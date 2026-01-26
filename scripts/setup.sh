@@ -22,6 +22,10 @@ echo "Installing dev tools..."
 sudo apt install -y curl wget build-essential python3-pip python3-venv
 
 # important
+OS_CODENAME=$(lsb_release -cs)
+wget https://repo.radeon.com/amdgpu-install/6.2/ubuntu/$OS_CODENAME/amdgpu-install_6.2.60200-1_all.deb
+sudo apt install ./amdgpu-install_6.2.60200-1_all.deb -y
+sudo amdgpu-install -y --usecase=graphics,rocm --no-dkms
 sudo apt install libnuma-dev
 
 sudo usermod -a -G render,video $USER
