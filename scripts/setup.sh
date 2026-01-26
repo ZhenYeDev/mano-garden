@@ -21,15 +21,10 @@ sudo apt install python3-setuptools python3-wheel libstdc++-12-dev
 echo "Installing dev tools..."
 sudo apt install -y curl wget build-essential python3-pip python3-venv
 
-# 3. Enter the following commands to install the installer script for Ubuntu version 24.04.
-
-sudo apt update
+# important
 sudo apt install libnuma-dev
 
-# 2. Install Zsh and basic tools
-echo "Installing dev tools..."
-sudo apt install -y curl wget build-essential python3-pip python3-venv
-
+sudo usermod -a -G render,video $USER
 
 echo "Install finished, please reboot your device."
 
