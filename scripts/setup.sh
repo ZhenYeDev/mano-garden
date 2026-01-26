@@ -21,7 +21,7 @@ sudo apt install python3-setuptools python3-wheel libstdc++-12-dev
 
 sudo apt update
 OS_CODENAME=$(lsb_release -cs)
-wget -O amdgpu-install_all.deb https://repo.radeon.com/amdgpu-install/7.1.1/ubuntu/$OS_CODENAME/amdgpu-install_7.1.1.70101-1_all.deb
+wget -O amdgpu-install_all.deb https://repo.radeon.com/amdgpu-install/6.2/ubuntu/$OS_CODENAME/amdgpu-install_6.2.60200-1_all.deb
 sudo apt install ./amdgpu-install_all.deb
 
 # 2. Install Zsh and basic tools
